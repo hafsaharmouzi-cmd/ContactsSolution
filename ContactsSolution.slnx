@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="ContactBusinessLayer/ContactsBusinessLayer.csproj" Id="e533f207-e07a-4d21-90bd-95a635e42ccc" />
+  <Project Path="ContactsDataAccessLayer/ContactsDataAccessLayer.csproj" Id="dccc4184-857c-4f65-88b3-8e1ccea8b9e7" />
+  <Project Path="ContactsManagement/ContactsManagement.csproj" Id="a5783e5f-d9a3-47b9-b128-5f5bc9c875c2" />
+</Solution>

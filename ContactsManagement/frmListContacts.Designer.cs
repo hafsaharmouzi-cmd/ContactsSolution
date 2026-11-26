@@ -1,0 +1,320 @@
+﻿namespace ContactsManagement
+{
+    partial class frmListContacts
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmListContacts));
+            this.frmListContactsForm = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
+            this.pnlTitleBar = new Guna.UI2.WinForms.Guna2Panel();
+            this.ImageButton = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.lblAppTitle = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.ctrlClose = new Guna.UI2.WinForms.Guna2ControlBox();
+            this.ctrlMinimize = new Guna.UI2.WinForms.Guna2ControlBox();
+            this.ctrlMaximize = new Guna.UI2.WinForms.Guna2ControlBox();
+            this.dragTitleBar = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.lblHeading = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.lblCount = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.txtSearch = new Guna.UI2.WinForms.Guna2TextBox();
+            this.btnAddNewContact = new Guna.UI2.WinForms.Guna2Button();
+            this.pnlGridCard = new Guna.UI2.WinForms.Guna2Panel();
+            this.dgvAllContacts = new Guna.UI2.WinForms.Guna2DataGridView();
+            this.msgDialog = new Guna.UI2.WinForms.Guna2MessageDialog();
+            this.pnlTitleBar.SuspendLayout();
+            this.pnlGridCard.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAllContacts)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // frmListContactsForm
+            // 
+            this.frmListContactsForm.BorderRadius = 14;
+            this.frmListContactsForm.ContainerControl = this;
+            this.frmListContactsForm.DockIndicatorTransparencyValue = 0.6D;
+            this.frmListContactsForm.TransparentWhileDrag = true;
+            // 
+            // pnlTitleBar
+            // 
+            this.pnlTitleBar.Controls.Add(this.ImageButton);
+            this.pnlTitleBar.Controls.Add(this.lblAppTitle);
+            this.pnlTitleBar.Controls.Add(this.ctrlClose);
+            this.pnlTitleBar.Controls.Add(this.ctrlMinimize);
+            this.pnlTitleBar.Controls.Add(this.ctrlMaximize);
+            this.pnlTitleBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlTitleBar.FillColor = System.Drawing.Color.White;
+            this.pnlTitleBar.Location = new System.Drawing.Point(0, 0);
+            this.pnlTitleBar.Name = "pnlTitleBar";
+            this.pnlTitleBar.Size = new System.Drawing.Size(1156, 79);
+            this.pnlTitleBar.TabIndex = 0;
+            // 
+            // ImageButton
+            // 
+            this.ImageButton.BackColor = System.Drawing.Color.Transparent;
+            this.ImageButton.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImageButton.HoverState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImageButton.Image = global::ContactsManagement.Properties.Resources.Contacts_Icon;
+            this.ImageButton.ImageOffset = new System.Drawing.Point(0, 0);
+            this.ImageButton.ImageRotate = 0F;
+            this.ImageButton.Location = new System.Drawing.Point(49, 22);
+            this.ImageButton.Name = "ImageButton";
+            this.ImageButton.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.ImageButton.Size = new System.Drawing.Size(53, 45);
+            this.ImageButton.TabIndex = 1;
+            // 
+            // lblAppTitle
+            // 
+            this.lblAppTitle.AutoSize = false;
+            this.lblAppTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblAppTitle.Font = new System.Drawing.Font("Segoe MDL2 Assets", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAppTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
+            this.lblAppTitle.Location = new System.Drawing.Point(117, 22);
+            this.lblAppTitle.Name = "lblAppTitle";
+            this.lblAppTitle.Size = new System.Drawing.Size(363, 54);
+            this.lblAppTitle.TabIndex = 3;
+            this.lblAppTitle.Text = "Contacts Manager";
+            // 
+            // ctrlClose
+            // 
+            this.ctrlClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ctrlClose.BackColor = System.Drawing.Color.Transparent;
+            this.ctrlClose.BorderRadius = 8;
+            this.ctrlClose.FillColor = System.Drawing.Color.Transparent;
+            this.ctrlClose.HoverState.FillColor = System.Drawing.Color.LightCoral;
+            this.ctrlClose.HoverState.IconColor = System.Drawing.Color.White;
+            this.ctrlClose.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.ctrlClose.Location = new System.Drawing.Point(1099, 11);
+            this.ctrlClose.Name = "ctrlClose";
+            this.ctrlClose.Size = new System.Drawing.Size(45, 29);
+            this.ctrlClose.TabIndex = 2;
+            // 
+            // ctrlMinimize
+            // 
+            this.ctrlMinimize.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ctrlMinimize.BackColor = System.Drawing.Color.Transparent;
+            this.ctrlMinimize.BorderRadius = 8;
+            this.ctrlMinimize.ControlBoxType = Guna.UI2.WinForms.Enums.ControlBoxType.MinimizeBox;
+            this.ctrlMinimize.FillColor = System.Drawing.Color.Transparent;
+            this.ctrlMinimize.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ctrlMinimize.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.ctrlMinimize.Location = new System.Drawing.Point(997, 11);
+            this.ctrlMinimize.Name = "ctrlMinimize";
+            this.ctrlMinimize.Size = new System.Drawing.Size(45, 29);
+            this.ctrlMinimize.TabIndex = 1;
+            // 
+            // ctrlMaximize
+            // 
+            this.ctrlMaximize.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ctrlMaximize.BackColor = System.Drawing.Color.Transparent;
+            this.ctrlMaximize.BorderRadius = 8;
+            this.ctrlMaximize.ControlBoxType = Guna.UI2.WinForms.Enums.ControlBoxType.MaximizeBox;
+            this.ctrlMaximize.FillColor = System.Drawing.Color.Transparent;
+            this.ctrlMaximize.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.ctrlMaximize.Location = new System.Drawing.Point(1048, 11);
+            this.ctrlMaximize.Name = "ctrlMaximize";
+            this.ctrlMaximize.Size = new System.Drawing.Size(45, 29);
+            this.ctrlMaximize.TabIndex = 0;
+            // 
+            // dragTitleBar
+            // 
+            this.dragTitleBar.DockIndicatorTransparencyValue = 0.6D;
+            this.dragTitleBar.TargetControl = this.pnlTitleBar;
+            this.dragTitleBar.UseTransparentDrag = true;
+            // 
+            // lblHeading
+            // 
+            this.lblHeading.AutoSize = false;
+            this.lblHeading.BackColor = System.Drawing.Color.Transparent;
+            this.lblHeading.Font = new System.Drawing.Font("Segoe UI Semibold", 20F, System.Drawing.FontStyle.Bold);
+            this.lblHeading.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
+            this.lblHeading.Location = new System.Drawing.Point(49, 106);
+            this.lblHeading.Name = "lblHeading";
+            this.lblHeading.Size = new System.Drawing.Size(238, 62);
+            this.lblHeading.TabIndex = 1;
+            this.lblHeading.Text = "All Contacts";
+            // 
+            // lblCount
+            // 
+            this.lblCount.AutoSize = false;
+            this.lblCount.BackColor = System.Drawing.Color.Transparent;
+            this.lblCount.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblCount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.lblCount.Location = new System.Drawing.Point(49, 143);
+            this.lblCount.Name = "lblCount";
+            this.lblCount.Size = new System.Drawing.Size(136, 25);
+            this.lblCount.TabIndex = 2;
+            this.lblCount.Text = "0 contacts";
+            // 
+            // txtSearch
+            // 
+            this.txtSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(246)))), ((int)(((byte)(251)))));
+            this.txtSearch.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(230)))), ((int)(((byte)(240)))));
+            this.txtSearch.BorderRadius = 12;
+            this.txtSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtSearch.DefaultText = "";
+            this.txtSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(79)))), ((int)(((byte)(107)))), ((int)(((byte)(237)))));
+            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
+            this.txtSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(79)))), ((int)(((byte)(107)))), ((int)(((byte)(237)))));
+            this.txtSearch.Location = new System.Drawing.Point(505, 106);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.PlaceholderText = "Search by name, email or phone...";
+            this.txtSearch.SelectedText = "";
+            this.txtSearch.Size = new System.Drawing.Size(343, 48);
+            this.txtSearch.TabIndex = 3;
+            // 
+            // btnAddNewContact
+            // 
+            this.btnAddNewContact.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(246)))), ((int)(((byte)(251)))));
+            this.btnAddNewContact.BorderRadius = 12;
+            this.btnAddNewContact.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddNewContact.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddNewContact.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAddNewContact.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAddNewContact.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(79)))), ((int)(((byte)(107)))), ((int)(((byte)(237)))));
+            this.btnAddNewContact.Font = new System.Drawing.Font("Segoe UI Semibold", 10.5F, System.Drawing.FontStyle.Bold);
+            this.btnAddNewContact.ForeColor = System.Drawing.Color.White;
+            this.btnAddNewContact.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(63)))), ((int)(((byte)(88)))), ((int)(((byte)(212)))));
+            this.btnAddNewContact.Location = new System.Drawing.Point(869, 108);
+            this.btnAddNewContact.Name = "btnAddNewContact";
+            this.btnAddNewContact.Size = new System.Drawing.Size(244, 45);
+            this.btnAddNewContact.TabIndex = 4;
+            this.btnAddNewContact.Text = "+ Add New Contact";
+            // 
+            // pnlGridCard
+            // 
+            this.pnlGridCard.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pnlGridCard.BorderRadius = 14;
+            this.pnlGridCard.Controls.Add(this.dgvAllContacts);
+            this.pnlGridCard.FillColor = System.Drawing.Color.White;
+            this.pnlGridCard.Location = new System.Drawing.Point(49, 193);
+            this.pnlGridCard.Name = "pnlGridCard";
+            this.pnlGridCard.Padding = new System.Windows.Forms.Padding(12);
+            this.pnlGridCard.Size = new System.Drawing.Size(1064, 401);
+            this.pnlGridCard.TabIndex = 5;
+            // 
+            // dgvAllContacts
+            // 
+            this.dgvAllContacts.AllowUserToAddRows = false;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.dgvAllContacts.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAllContacts.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvAllContacts.ColumnHeadersHeight = 4;
+            this.dgvAllContacts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvAllContacts.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvAllContacts.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvAllContacts.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(247)))));
+            this.dgvAllContacts.Location = new System.Drawing.Point(12, 12);
+            this.dgvAllContacts.MultiSelect = false;
+            this.dgvAllContacts.Name = "dgvAllContacts";
+            this.dgvAllContacts.RowHeadersVisible = false;
+            this.dgvAllContacts.RowHeadersWidth = 51;
+            this.dgvAllContacts.RowTemplate.Height = 24;
+            this.dgvAllContacts.Size = new System.Drawing.Size(1040, 377);
+            this.dgvAllContacts.TabIndex = 0;
+            this.dgvAllContacts.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
+            this.dgvAllContacts.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(247)))));
+            this.dgvAllContacts.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvAllContacts.ThemeStyle.HeaderStyle.Height = 4;
+            this.dgvAllContacts.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvAllContacts.ThemeStyle.RowsStyle.Height = 24;
+            // 
+            // msgDialog
+            // 
+            this.msgDialog.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            this.msgDialog.Caption = null;
+            this.msgDialog.Icon = Guna.UI2.WinForms.MessageDialogIcon.None;
+            this.msgDialog.Parent = null;
+            this.msgDialog.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
+            this.msgDialog.Text = null;
+            // 
+            // frmListContacts
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1156, 636);
+            this.Controls.Add(this.pnlGridCard);
+            this.Controls.Add(this.btnAddNewContact);
+            this.Controls.Add(this.txtSearch);
+            this.Controls.Add(this.lblCount);
+            this.Controls.Add(this.lblHeading);
+            this.Controls.Add(this.pnlTitleBar);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Name = "frmListContacts";
+            this.Text = "Contact Manager";
+            this.Load += new System.EventHandler(this.frmListContacts_Load);
+            this.pnlTitleBar.ResumeLayout(false);
+            this.pnlGridCard.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAllContacts)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private Guna.UI2.WinForms.Guna2BorderlessForm frmListContactsForm;
+        private Guna.UI2.WinForms.Guna2Panel pnlTitleBar;
+        private Guna.UI2.WinForms.Guna2DragControl dragTitleBar;
+        private Guna.UI2.WinForms.Guna2ControlBox ctrlClose;
+        private Guna.UI2.WinForms.Guna2ControlBox ctrlMinimize;
+        private Guna.UI2.WinForms.Guna2ControlBox ctrlMaximize;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lblAppTitle;
+        private Guna.UI2.WinForms.Guna2ImageButton ImageButton;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lblCount;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lblHeading;
+        private Guna.UI2.WinForms.Guna2TextBox txtSearch;
+        private Guna.UI2.WinForms.Guna2Button btnAddNewContact;
+        private Guna.UI2.WinForms.Guna2Panel pnlGridCard;
+        private Guna.UI2.WinForms.Guna2DataGridView dgvAllContacts;
+        private Guna.UI2.WinForms.Guna2MessageDialog msgDialog;
+    }
+}
+
