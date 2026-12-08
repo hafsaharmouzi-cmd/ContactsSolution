@@ -62,7 +62,7 @@ namespace ContactsManagement
             _SetHeader("Phone", "Phone", 90);
             _SetHeader("Address", "Address", 130);
             _SetHeader("DateOfBirth", "Date of Birth", 90);
-            _SetHeader("CountryID", "Country ID", 60);
+           
 
             if (dgvAllContacts.Columns.Contains("DateOfBirth"))
                 dgvAllContacts.Columns["DateOfBirth"].DefaultCellStyle.Format = "dd MMM yyyy";
@@ -70,6 +70,9 @@ namespace ContactsManagement
             // The raw image path is not useful in a grid, so it is hidden.
             if (dgvAllContacts.Columns.Contains("ImagePath"))
                 dgvAllContacts.Columns["ImagePath"].Visible = false;
+            // The raw Country ID is not useful in a grid, so it is hidden
+            if (dgvAllContacts.Columns.Contains("CountryID"))
+                dgvAllContacts.Columns["CountryID"].Visible = false;
         }
 
         private static string _EscapeLike(string value)
@@ -133,5 +136,86 @@ namespace ContactsManagement
         {
             _ApplyFilter();
         }
+
+        private void btnAddNewContact_Click(object sender, EventArgs e)
+        {
+            using (frmAddEditContact frm = new frmAddEditContact(-1))
+            {
+                frm.ShowDialog();
+            }
+
+            _RefreshContactsList();
+        }
+
+        private void dgvAllContacts_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex >= 0)
+                editToolStripMenuItem_Click(sender, e);
+        }
+
+        // Right-click must select the row under the cursor, otherwise Edit/Delete
+        // would act on whichever row was selected before.
+        private void dgvAllContacts_CellMouseDown(object sender, DataGridViewCellMouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Right && e.RowIndex >= 0)
+            {
+                dgvAllContacts.ClearSelection();
+                dgvAllContacts.Rows[e.RowIndex].Selected = true;
+                dgvAllContacts.CurrentCell = dgvAllContacts.Rows[e.RowIndex].Cells[0];
+            }
+        }
+
+        // Do not show the menu when the right-click is not on a row.
+        private void cmsContact_Opening(object sender, CancelEventArgs e)
+        {
+            Point p = dgvAllContacts.PointToClient(Cursor.Position);
+            e.Cancel = dgvAllContacts.HitTest(p.X, p.Y).RowIndex < 0;
+        }
+
+        private void editToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int contactID = _GetSelectedContactID();
+            if (contactID == -1)
+                return;
+
+            using (frmAddEditContact frm = new frmAddEditContact(contactID))
+            {
+                frm.ShowDialog();
+            }
+
+            _RefreshContactsList();
+        }
+
+        private void deleteToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int contactID = _GetSelectedContactID();
+            if (contactID == -1)
+                return;
+
+            if (_ShowMessage("Are you sure you want to delete contact [" + contactID + "]?",
+                    "Confirm Delete",
+                    Guna.UI2.WinForms.MessageDialogButtons.YesNo,
+                    Guna.UI2.WinForms.MessageDialogIcon.Warning) == DialogResult.Yes)
+            {
+                // Perform delete and refresh
+                if (clsContact.DeleteContact(contactID))
+                {
+                    _ShowMessage("Contact Deleted Successfully.", "Deleted",
+                        Guna.UI2.WinForms.MessageDialogButtons.OK,
+                        Guna.UI2.WinForms.MessageDialogIcon.Information);
+                    _RefreshContactsList();
+                }
+                else
+                {
+                    _ShowMessage("Contact is not deleted.", "Error",
+                        Guna.UI2.WinForms.MessageDialogButtons.OK,
+                        Guna.UI2.WinForms.MessageDialogIcon.Error);
+                }
+            }
+        }
+
+
+
+
     }
 }
