@@ -32,6 +32,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmListContacts));
             this.frmListContactsForm = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.pnlTitleBar = new Guna.UI2.WinForms.Guna2Panel();
@@ -47,11 +48,11 @@
             this.btnAddNewContact = new Guna.UI2.WinForms.Guna2Button();
             this.pnlGridCard = new Guna.UI2.WinForms.Guna2Panel();
             this.dgvAllContacts = new Guna.UI2.WinForms.Guna2DataGridView();
-            this.msgDialog = new Guna.UI2.WinForms.Guna2MessageDialog();
-            this.dragTitleLabel = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.cmsContact = new Guna.UI2.WinForms.Guna2ContextMenuStrip();
             this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.msgDialog = new Guna.UI2.WinForms.Guna2MessageDialog();
+            this.dragTitleLabel = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.pnlTitleBar.SuspendLayout();
             this.pnlGridCard.SuspendLayout();
@@ -240,6 +241,7 @@
             // dgvAllContacts
             // 
             this.dgvAllContacts.AllowUserToAddRows = false;
+            this.dgvAllContacts.AllowUserToResizeColumns = false;
             this.dgvAllContacts.AllowUserToResizeRows = false;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
             this.dgvAllContacts.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
@@ -256,7 +258,7 @@
             this.dgvAllContacts.ContextMenuStrip = this.cmsContact;
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
             dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
@@ -270,9 +272,17 @@
             this.dgvAllContacts.MultiSelect = false;
             this.dgvAllContacts.Name = "dgvAllContacts";
             this.dgvAllContacts.ReadOnly = true;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAllContacts.RowHeadersDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvAllContacts.RowHeadersVisible = false;
             this.dgvAllContacts.RowHeadersWidth = 51;
-            this.dgvAllContacts.RowTemplate.Height = 24;
+            this.dgvAllContacts.RowTemplate.Height = 40;
             this.dgvAllContacts.Size = new System.Drawing.Size(1064, 401);
             this.dgvAllContacts.TabIndex = 0;
             this.dgvAllContacts.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
@@ -282,24 +292,10 @@
             this.dgvAllContacts.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.dgvAllContacts.ThemeStyle.HeaderStyle.Height = 44;
             this.dgvAllContacts.ThemeStyle.ReadOnly = true;
-            this.dgvAllContacts.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvAllContacts.ThemeStyle.RowsStyle.Height = 24;
+            this.dgvAllContacts.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvAllContacts.ThemeStyle.RowsStyle.Height = 40;
             this.dgvAllContacts.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvAllContacts_CellDoubleClick);
             this.dgvAllContacts.CellMouseDown += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvAllContacts_CellMouseDown);
-            // 
-            // msgDialog
-            // 
-            this.msgDialog.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
-            this.msgDialog.Caption = null;
-            this.msgDialog.Icon = Guna.UI2.WinForms.MessageDialogIcon.None;
-            this.msgDialog.Parent = null;
-            this.msgDialog.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
-            this.msgDialog.Text = null;
-            // 
-            // dragTitleLabel
-            // 
-            this.dragTitleLabel.DockIndicatorTransparencyValue = 0.6D;
-            this.dragTitleLabel.UseTransparentDrag = true;
             // 
             // cmsContact
             // 
@@ -333,6 +329,20 @@
             this.deleteToolStripMenuItem.Size = new System.Drawing.Size(122, 24);
             this.deleteToolStripMenuItem.Text = "Delete";
             this.deleteToolStripMenuItem.Click += new System.EventHandler(this.deleteToolStripMenuItem_Click);
+            // 
+            // msgDialog
+            // 
+            this.msgDialog.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            this.msgDialog.Caption = null;
+            this.msgDialog.Icon = Guna.UI2.WinForms.MessageDialogIcon.None;
+            this.msgDialog.Parent = this;
+            this.msgDialog.Style = Guna.UI2.WinForms.MessageDialogStyle.Light;
+            this.msgDialog.Text = null;
+            // 
+            // dragTitleLabel
+            // 
+            this.dragTitleLabel.DockIndicatorTransparencyValue = 0.6D;
+            this.dragTitleLabel.UseTransparentDrag = true;
             // 
             // frmListContacts
             // 
