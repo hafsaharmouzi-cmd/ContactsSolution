@@ -67,6 +67,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmAddEditContact.resx">
+      <DependentUpon>frmAddEditContact.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmListContacts.resx">
       <DependentUpon>frmListContacts.cs</DependentUpon>
     </EmbeddedResource>
