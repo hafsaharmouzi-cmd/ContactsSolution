@@ -186,6 +186,6 @@ C# Windows Forms Desktop Application Project
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; Developed using C#, .NET Windows Forms, and SQL Server.
-\</p>
+</p>
