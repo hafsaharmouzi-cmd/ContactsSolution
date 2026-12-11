@@ -196,15 +196,16 @@
             // 
             // ctrlClose
             // 
+            this.ctrlClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.ctrlClose.BackColor = System.Drawing.Color.Transparent;
             this.ctrlClose.BorderRadius = 12;
             this.ctrlClose.FillColor = System.Drawing.Color.Transparent;
             this.ctrlClose.HoverState.FillColor = System.Drawing.Color.LightCoral;
             this.ctrlClose.HoverState.IconColor = System.Drawing.Color.White;
             this.ctrlClose.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.ctrlClose.Location = new System.Drawing.Point(761, 12);
+            this.ctrlClose.Location = new System.Drawing.Point(750, 12);
             this.ctrlClose.Name = "ctrlClose";
-            this.ctrlClose.Size = new System.Drawing.Size(29, 29);
+            this.ctrlClose.Size = new System.Drawing.Size(40, 29);
             this.ctrlClose.TabIndex = 1;
             // 
             // lblMode

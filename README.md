@@ -114,7 +114,7 @@ Open the solution file `ContactsSolution.sln` using Visual Studio.
 
 - Create or restore the `ContactsDB` database.
 - Create the required `Contacts` and `Countries` tables.
-- Execute the SQL initialization script if included in the repository.
+- Execute the SQL initialization script included in the repository.
 
 **Step 4: Configure the connection string**
 
@@ -186,6 +186,6 @@ C# Windows Forms Desktop Application Project
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; Developed using C#, .NET Windows Forms, and SQL Server.
-\</p>
+</p>

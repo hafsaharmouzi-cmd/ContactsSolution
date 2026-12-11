@@ -87,10 +87,10 @@
             this.ImageButton.Image = global::ContactsManagement.Properties.Resources.Contacts_Icon;
             this.ImageButton.ImageOffset = new System.Drawing.Point(0, 0);
             this.ImageButton.ImageRotate = 0F;
-            this.ImageButton.Location = new System.Drawing.Point(49, 22);
+            this.ImageButton.Location = new System.Drawing.Point(21, 11);
             this.ImageButton.Name = "ImageButton";
             this.ImageButton.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.ImageButton.Size = new System.Drawing.Size(53, 45);
+            this.ImageButton.Size = new System.Drawing.Size(81, 64);
             this.ImageButton.TabIndex = 1;
             // 
             // lblAppTitle
