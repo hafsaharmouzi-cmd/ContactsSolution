@@ -68,7 +68,6 @@
             // 
             // guna2FrmAddEditContact
             // 
-            this.guna2FrmAddEditContact.BorderRadius = 14;
             this.guna2FrmAddEditContact.ContainerControl = this;
             this.guna2FrmAddEditContact.DockIndicatorTransparencyValue = 0.6D;
             this.guna2FrmAddEditContact.TransparentWhileDrag = true;
@@ -113,7 +112,7 @@
             this.lblContactID.ForeColor = System.Drawing.Color.White;
             this.lblContactID.Location = new System.Drawing.Point(114, 478);
             this.lblContactID.Name = "lblContactID";
-            this.lblContactID.Size = new System.Drawing.Size(15, 42);
+            this.lblContactID.Size = new System.Drawing.Size(15, 43);
             this.lblContactID.TabIndex = 20;
             this.lblContactID.Text = "-";
             // 
@@ -197,7 +196,6 @@
             // 
             // ctrlClose
             // 
-            this.ctrlClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.ctrlClose.BackColor = System.Drawing.Color.Transparent;
             this.ctrlClose.BorderRadius = 12;
             this.ctrlClose.FillColor = System.Drawing.Color.Transparent;

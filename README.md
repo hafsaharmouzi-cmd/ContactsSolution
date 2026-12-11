@@ -1,8 +1,8 @@
 # Contacts Management System
 
-\<p align="center">   \<img src="assets/dashboard.png" width="85%" alt="Main Dashboard"> \</p>
+<p align="center">   <img src="assets/dashboard.png" width="85%" alt="Main Dashboard"> </p>
 
-\<p align="center">   A desktop application for managing and organizing contact information. \</p>
+<p align="center">   A desktop application for managing and organizing contact information. </p>
 
 ---
 
@@ -18,13 +18,13 @@ The project demonstrates the practical application of object-oriented programmin
 
 ### Main Dashboard
 
-\<p align="center">
-&#x20; \<img src="assets/dashboard.png" width="85%" alt="Main Dashboard">
-\</p>
+<p align="center">
+&#x20; <img src="assets/dashboard.png" width="85%" alt="Main Dashboard">
+</p>
 
 ### Add / Edit Contact
 
-\<p align="center">   \<img src="assets/add-edit-contact.png" width="85%" alt="Add and Edit Contact Interface"> \</p>
+<p align="center">   <img src="assets/add-edit-contact.png" width="85%" alt="Add and Edit Contact Interface"> </p>
 
 ## 3. Features
 
@@ -103,7 +103,7 @@ Stores country information and provides the country references associated with c
 **Step 1: Clone the repository**
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/hafsaharmouzi-cmd/ContactsSolution
 ```
 
 **Step 2: Open the project**

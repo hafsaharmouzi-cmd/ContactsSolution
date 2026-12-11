@@ -61,7 +61,6 @@
             // 
             // frmListContactsForm
             // 
-            this.frmListContactsForm.BorderRadius = 14;
             this.frmListContactsForm.ContainerControl = this;
             this.frmListContactsForm.DockIndicatorTransparencyValue = 0.6D;
             this.frmListContactsForm.TransparentWhileDrag = true;
